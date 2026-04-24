@@ -60,3 +60,4 @@ Subscribe it to:
 - `deployment.canceled`
 
 Use the webhook secret shown by Vercel as `VERCEL_WEBHOOK_SECRET`.
+# deploy-bot
